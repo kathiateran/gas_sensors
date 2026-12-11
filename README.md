@@ -67,6 +67,8 @@ Looking back at this project, I'd change four things. I've since done all of the
 - The HMM is replaced by a **Gaussian mixture model**. These rows aren't a sequence, so an HMM's transition probabilities don't mean anything here. Without them, a Gaussian HMM is a Gaussian mixture.
 - Fuzzy c-means is a short NumPy implementation of the same algorithm, so the notebook needs only scikit-learn and SciPy.
 
+The notebook's saved outputs were produced by running its cells in order with a plain Python script, not in Jupyter; it hasn't been opened in Jupyter yet.
+
 Per sensor, with clusters matched to alcohols before scoring:
 
 | Sensor | SVM | KNN | Gaussian mixture | FCM |
